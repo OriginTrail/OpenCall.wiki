@@ -1,3 +1,5 @@
+
+
 The purpose of this open call is to support the development and deployment of supply chain
 and other applications, which utilise the OriginTrail protocol and will run on the OriginTrail
 Decentralized Network (ODN). The goal of the open call is to launch 10 relevant scalable use
@@ -12,13 +14,15 @@ By launching the open call, we aim to initiate the development of innovative and
 solutions on top of the OriginTrail protocol and onboard selected teams to the OriginTrail
 Decentralized Network on its public launch date. The OriginTrail open call aims to identify the
 most promising solutions, which solve meaningful business challenges in the following fields:
-● Supply chain integrity,
-● Supply chain management,
-● Trade finance,
-● Data ownership
-● Compliance,
-● All other fields with viable use cases in terms of the open call and appropriate use of
+
+- Supply chain integrity,
+- Supply chain management,
+- Trade finance,
+- Data ownership
+- Compliance,
+- All other fields with viable use cases in terms of the open call and appropriate use of
 technology.
+
 The open call is aimed at development and business talent from around the world. OriginTrail is
 creating an ecosystem that encourages and rewards ideation and experimentation with new
 business models. We are fostering innovative solutions for global supply chains.
