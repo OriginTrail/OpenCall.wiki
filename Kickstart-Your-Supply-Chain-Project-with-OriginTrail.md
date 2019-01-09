@@ -26,3 +26,5 @@ technology.
 The open call is aimed at development and business talent from around the world. OriginTrail is
 creating an ecosystem that encourages and rewards ideation and experimentation with new
 business models. We are fostering innovative solutions for global supply chains.
+
+You can see the projects which are competing on our website: https://origintrail.io/opencall/projects
